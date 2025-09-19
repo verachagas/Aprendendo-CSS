@@ -1,0 +1,19 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    justify-content: space-between; /* joga os box na estrema dir/esq */
+    flex-wrap: wrap; /* para não esmagar os box ou seja joga para baixo */
+    background: #222;
+    display: flex;
+    gap: 20px;
+    padding: 50px 0px;
+
+    & .box {
+background-color: blueviolet; 
+border-radius: 8px;
+height: 200px; 
+width: 200px;  }
+}
