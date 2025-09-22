@@ -1,17 +1,19 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    }
-    h1 {
+}
 
-        color: #fff;
-    }
-    body {
-        background-image: url("./img/image.png");
-     background-repeat: no-repeat;
-     background-position: center;
-        background-size: cover;
-        height: 100vh;
-        
+body {
+    background-image: url("./img/cores.jpg");/* colocar imagem de fundo da pagina */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+
+}
+
+h1 {
+
+    color: white;
 }

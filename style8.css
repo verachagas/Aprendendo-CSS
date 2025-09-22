@@ -1,19 +1,22 @@
-*{
-    margin: 0%;
-    padding: 0%;
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
 }
-.container{
-    justify-content: space-between; /* joga os box na estrema dir/esq */
-    flex-wrap: wrap; /* para não esmagar os box ou seja joga para baixo */
+
+.container {
     background: #222;
+    justify-content: space-around;
+    flex-wrap: wrap;
     display: flex;
     gap: 20px;
-    padding: 50px 0px;
+    padding: 50px;
 
     & .box {
-background-color: blueviolet; 
-border-radius: 8px;
-height: 200px; 
-width: 200px;  }
+        border-radius: 8px;
+        background-color: blueviolet;
+        width: 200px;
+        height: 200px;
+    }
 }

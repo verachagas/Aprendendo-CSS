@@ -1,28 +1,33 @@
 *{
-    margin: 0%;
-    padding: 0%;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
 }
-div{
-    background-attachment: fixed;/* efeito barallax */
-    padding: 100px;
-    text-align: center;
-    background-position: center;
-    background-repeat: no-repeat;/* para nao repetir imagem de fundo */
-    background-size: cover;/* centralizar a imagem no tamanho ideal */
-}
-.dilma, .bob, .venus {
-    color: #fff;
 
+div{
+    padding: 100px;
+    text-align: center;/* texto centralizado */
+    background-position: center;/* posicionar */
+    background-repeat: no-repeat;/* para nao repetir as imagens varias vezes */
+    background-size: cover;/* centralizar a imagem do tamanho ideal */
+    background-attachment: fixed;/* efeito parallax */
+    
 }
+.img1 ,.img3, .img5{
+    color: #fff;
+}
+
 p{
     margin-top: 30px;
 }
-.bob{background-image: url("./img/bob.png");}
 
-.dilma{
-    background-image: url("./img/dilma.png");
+.img1{
+    background-image: url(./img/arara.jpg)
 }
-.venus {
-background-image: url("./img/venus.png");
+.img3{
+    background-image: url(./img/cachorro.jpg);
+}
+.img5{
+    background-image: url(./img/iguana.jpg);
 }
